@@ -1,0 +1,373 @@
+/* PT. Cipta Himayata — Custom Theme Styles & Animations */
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  color: #042619;
+  background-color: #FFFFFE;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide scrollbars on horizontal process tabs */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Infinite Logo Marquee */
+@keyframes chMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.ch-marquee-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: chMarquee 26s linear infinite;
+  will-change: transform;
+}
+
+.ch-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Scroll Reveal Animations */
+.ch-reveal {
+  opacity: 0;
+  transform: translate3d(0, 26px, 0);
+  transition: opacity 0.75s cubic-bezier(0.21, 0.45, 0.32, 0.9),
+              transform 0.75s cubic-bezier(0.21, 0.45, 0.32, 0.9);
+  will-change: opacity, transform;
+}
+
+.ch-reveal-left {
+  opacity: 0;
+  transform: translate3d(-26px, 0, 0);
+  transition: opacity 0.75s cubic-bezier(0.21, 0.45, 0.32, 0.9),
+              transform 0.75s cubic-bezier(0.21, 0.45, 0.32, 0.9);
+}
+
+.ch-reveal-right {
+  opacity: 0;
+  transform: translate3d(26px, 0, 0);
+  transition: opacity 0.75s cubic-bezier(0.21, 0.45, 0.32, 0.9),
+              transform 0.75s cubic-bezier(0.21, 0.45, 0.32, 0.9);
+}
+
+.ch-reveal.is-visible,
+.ch-reveal-left.is-visible,
+.ch-reveal-right.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Swap Pill CTA Button (Finsyc signature hover swap) */
+.ch-swap-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-direction: row;
+  padding-left: 20px;
+  padding-right: 8px;
+  transition: background-color 0.35s ease, color 0.35s ease, padding 0.35s cubic-bezier(0.22, 1, 0.36, 1), transform 0.2s ease, box-shadow 0.35s ease;
+  cursor: pointer;
+}
+
+.ch-swap-btn .ch-swap-text {
+  order: 1;
+  white-space: nowrap;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ch-swap-btn .ch-swap-icon {
+  order: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.35s ease;
+}
+
+.ch-swap-btn .ch-swap-icon svg {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ch-swap-btn:hover {
+  flex-direction: row-reverse;
+  padding-left: 8px;
+  padding-right: 20px;
+}
+
+.ch-swap-btn:hover .ch-swap-icon svg {
+  transform: translate(1px, -1px) scale(1.06);
+}
+
+.ch-swap-btn:active {
+  transform: scale(0.98);
+}
+
+.ch-swap-btn-sm {
+  padding-left: 18px;
+  padding-right: 6px;
+}
+
+.ch-swap-btn-sm:hover {
+  padding-left: 6px;
+  padding-right: 18px;
+}
+
+/* Mobile Drawer */
+#ch-mobile-drawer {
+  transform: translateX(100%);
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+#ch-mobile-drawer.is-open {
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+/* Process Panel Switch Animation */
+@keyframes chFadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.ch-process-animate {
+  animation: chFadeSlideUp 0.48s cubic-bezier(0.21, 0.45, 0.32, 0.9) both;
+}
+
+/* Process Tab Active */
+.ch-process-tab.is-active {
+  background-color: #FFFFFF;
+  box-shadow: 0 2px 12px rgba(4, 39, 24, 0.06);
+}
+.ch-process-tab.is-active .ch-tab-icon,
+.ch-process-tab.is-active .ch-tab-label {
+  color: #188E38 !important;
+  font-weight: 500;
+}
+
+/* Character Reveal */
+[data-char-reveal] .ch-char {
+  color: #E4E4E5;
+  transition: color 0.45s ease-out;
+}
+[data-char-reveal].is-revealed .ch-char {
+  color: #042619;
+}
+
+/* Integration Hub Pulse */
+@keyframes chHubPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.32;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.56;
+  }
+}
+.ch-hub-pulse {
+  animation: chHubPulse 4s ease-in-out infinite;
+}
+
+@keyframes chDotPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.22);
+    opacity: 1;
+  }
+}
+
+/* Pricing Card States */
+.ch-pricing-card {
+  border-color: rgba(4, 38, 25, 0.08);
+  background-color: #FFFFFF;
+  transform: translate3d(0, 0, 0);
+  transition: transform 0.48s cubic-bezier(0.21, 0.45, 0.32, 0.9),
+              box-shadow 0.48s cubic-bezier(0.21, 0.45, 0.32, 0.9),
+              border-color 0.4s ease;
+}
+
+.ch-pricing-card .ch-card-video-wrap {
+  opacity: 0;
+  transition: opacity 0.55s ease;
+  pointer-events: none;
+}
+
+.ch-pricing-card.is-active {
+  border-color: transparent;
+  transform: translate3d(0, -10px, 0);
+  box-shadow: 0 25px 50px -12px rgba(4, 38, 25, 0.25);
+}
+
+.ch-pricing-card.is-active .ch-card-video-wrap {
+  opacity: 1;
+}
+
+.ch-pricing-card .ch-price-divider {
+  border-color: rgba(4, 38, 25, 0.08);
+}
+.ch-pricing-card.is-active .ch-price-divider {
+  border-color: rgba(4, 38, 25, 0.2);
+}
+
+.ch-pricing-card .ch-price-cta {
+  background-color: #FFFFFF;
+  border-color: rgba(4, 38, 25, 0.12);
+  color: #042619;
+}
+.ch-pricing-card .ch-price-cta .ch-swap-icon {
+  background-color: #042619;
+  color: #FFFFFF;
+}
+.ch-pricing-card.is-active .ch-price-cta,
+.ch-pricing-card .ch-price-cta:hover {
+  background-color: #042619;
+  border-color: #042619;
+  color: #FFFFFF;
+}
+.ch-pricing-card.is-active .ch-price-cta .ch-swap-icon,
+.ch-pricing-card .ch-price-cta:hover .ch-swap-icon {
+  background-color: #FFFFFF;
+  color: #042619;
+}
+
+.ch-pricing-card .ch-features-label {
+  color: rgba(4, 38, 25, 0.42);
+}
+.ch-pricing-card.is-active .ch-features-label {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.ch-pricing-card .ch-feature-check {
+  background-color: transparent;
+  color: #14813C;
+}
+.ch-pricing-card.is-active .ch-feature-check {
+  background-color: #FFFFFF;
+  color: #042619;
+}
+
+.ch-pricing-card .ch-feature-text {
+  color: rgba(4, 38, 25, 0.8);
+}
+.ch-pricing-card.is-active .ch-feature-text {
+  color: #FFFFFF;
+}
+
+/* Testimonial Active Card */
+.ch-testimonial-card {
+  border: 1px solid rgba(4, 39, 24, 0.08);
+  background: rgba(255, 255, 255, 0.35);
+  transition: border-color 0.45s ease, box-shadow 0.45s ease, background-color 0.45s ease;
+}
+
+.ch-testimonial-card .ch-testi-bg {
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  pointer-events: none;
+}
+
+.ch-testimonial-card.is-active {
+  border-color: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 20px 50px rgba(4, 39, 24, 0.14);
+}
+
+.ch-testimonial-card.is-active .ch-testi-bg {
+  opacity: 1;
+}
+
+.ch-testimonial-card.is-active .ch-testi-quote,
+.ch-testimonial-card.is-active .ch-testi-name {
+  color: #FFFFFF !important;
+}
+
+.ch-testimonial-card.is-active .ch-testi-role {
+  color: rgba(255, 255, 255, 0.82) !important;
+  opacity: 1 !important;
+}
+
+/* WordPress Gutenberg Article Prose Styling */
+.ch-prose {
+  font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  line-height: 1.8;
+  color: rgba(4, 38, 25, 0.88);
+}
+.ch-prose h2 {
+  font-family: 'Onest', sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #042619;
+  margin: 2rem 0 0.85rem;
+  letter-spacing: -0.6px;
+}
+.ch-prose h3 {
+  font-family: 'Onest', sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #042619;
+  margin: 1.6rem 0 0.65rem;
+}
+.ch-prose p {
+  margin: 0 0 1.25rem;
+}
+.ch-prose ul, .ch-prose ol {
+  margin: 0 0 1.35rem 1.5rem;
+}
+.ch-prose ul { list-style-type: disc; }
+.ch-prose ol { list-style-type: decimal; }
+.ch-prose li { margin-bottom: 0.45rem; }
+.ch-prose blockquote {
+  border-left: 4px solid #128F5E;
+  padding: 0.85rem 1.25rem;
+  margin: 1.5rem 0;
+  background: #F2FAF7;
+  border-radius: 0 12px 12px 0;
+  color: #042619;
+  font-style: italic;
+}
+.ch-prose a {
+  color: #128F5E;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.ch-prose img {
+  border-radius: 16px;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem 0;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .ch-marquee-track, .ch-hub-pulse { animation: none; }
+  .ch-reveal, .ch-reveal-left, .ch-reveal-right { opacity: 1; transform: none; transition: none; }
+}

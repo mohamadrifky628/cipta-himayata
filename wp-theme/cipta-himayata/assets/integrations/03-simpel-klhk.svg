@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" fill="none">
+  <rect x="4" y="4" width="72" height="72" rx="18" fill="#E9F6EE"/>
+  <!-- Cloud sync shape -->
+  <path d="M27 52H54C58.42 52 62 48.42 62 44C62 39.88 58.88 36.49 54.88 36.05C53.68 29.21 47.72 24 40.5 24C33.03 24 26.86 29.58 26.02 36.8C22.02 37.54 19 41.04 19 45.25C19 49.0 22.58 52 27 52Z" fill="#FFFFFF" stroke="#188F38" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Mini eco bar chart inside cloud -->
+  <rect x="31" y="41" width="4.5" height="7" rx="2" fill="#86EFAC"/>
+  <rect x="38.2" y="36" width="4.5" height="12" rx="2" fill="#188F38"/>
+  <rect x="45.5" y="32" width="4.5" height="16" rx="2" fill="#042619"/>
+</svg>

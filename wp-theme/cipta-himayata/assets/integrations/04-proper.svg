@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" fill="none">
+  <rect x="4" y="4" width="72" height="72" rx="18" fill="#FEF6E6"/>
+  <!-- Award ribbon tails -->
+  <path d="M31 46L26 63L35.5 58L40 62L40 48" fill="#128F5E"/>
+  <path d="M49 46L54 63L44.5 58L40 62L40 48" fill="#042619"/>
+  <!-- Gold medal circle -->
+  <circle cx="40" cy="34" r="16" fill="#F59E0B"/>
+  <circle cx="40" cy="34" r="12" fill="#FBBF24" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Eco leaf emblem in medal -->
+  <path d="M35.5 39C35.5 33.2 39.2 29 44.5 29C44.5 34.8 40.8 39 35.5 39Z" fill="#042619"/>
+</svg>

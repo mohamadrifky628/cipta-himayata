@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" fill="none">
+  <rect x="4" y="4" width="72" height="72" rx="18" fill="#E8F4F2"/>
+  <!-- Globe inside circular management arrows -->
+  <circle cx="40" cy="40" r="13" fill="#FFFFFF" stroke="#042619" stroke-width="2.2"/>
+  <ellipse cx="40" cy="40" rx="6" ry="13" stroke="#128F5E" stroke-width="1.8"/>
+  <line x1="27" y1="40" x2="53" y2="40" stroke="#128F5E" stroke-width="1.8"/>
+  <!-- Circular arrows -->
+  <path d="M21 34C23.5 24.8 31.8 18 41.5 18C47.8 18 53.5 20.8 57.3 25.2" stroke="#188F38" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M58 19L57.8 25.8L51 25" stroke="#188F38" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M59 46C56.5 55.2 48.2 62 38.5 62C32.2 62 26.5 59.2 22.7 54.8" stroke="#042619" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M22 61L22.2 54.2L29 55" stroke="#042619" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

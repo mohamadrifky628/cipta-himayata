@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" fill="none">
+  <rect x="4" y="4" width="72" height="72" rx="18" fill="#EAF7F0"/>
+  <!-- Document outline -->
+  <path d="M26 20C26 17.79 27.79 16 30 16H45L56 27V56C56 58.21 54.21 60 52 60H30C27.79 60 26 58.21 26 56V20Z" fill="#FFFFFF" stroke="#128F5E" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M45 16V27H56" stroke="#128F5E" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Leaf + Node symbol inside document -->
+  <path d="M35 47C35 39.5 40 34 47 34C47 41.5 42 47 35 47Z" fill="#188F38"/>
+  <path d="M34 48L42.5 39.5" stroke="#042619" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="34" cy="31" r="2.5" fill="#128F5E"/>
+  <line x1="34" y1="53" x2="48" y2="53" stroke="#128F5E" stroke-width="2.4" stroke-linecap="round" opacity="0.45"/>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" width="560" height="380" fill="none">
+  <defs>
+    <filter id="f3-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#042619" flood-opacity="0.10"/>
+    </filter>
+    <filter id="f3-shadow-sm" x="-12%" y="-12%" width="124%" height="132%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#042619" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Main Telemetry Card -->
+  <g filter="url(#f3-shadow)">
+    <rect x="38" y="42" width="484" height="288" rx="22" fill="#FFFFFF" fill-opacity="0.96"/>
+    <rect x="38.75" y="42.75" width="482.5" height="286.5" rx="21.25" stroke="#042619" stroke-opacity="0.08" stroke-width="1.5"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="64" y="66" width="38" height="38" rx="11" fill="#E8F6EE"/>
+  <path d="M83 74C83 74 91 83 91 89C91 93.4 87.4 97 83 97C78.6 97 75 93.4 75 89C75 83 83 74 83 74Z" stroke="#128F5E" stroke-width="2.2" fill="#188F38" fill-opacity="0.15"/>
+  <text x="114" y="83" font-family="'Onest', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#042619">Pemantauan RKL-RPL &amp; Uji Lab</text>
+  <text x="114" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" fill="#042619" opacity="0.55">Telemetri Kualitas Udara, Air &amp; Tanah • Semester I</text>
+
+  <!-- Live Pulse Pill -->
+  <rect x="410" y="69" width="88" height="26" rx="13" fill="#E4F5EC"/>
+  <circle cx="424" cy="82" r="4" fill="#188F38"/>
+  <text x="434" y="86" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#128F5E">Normal</text>
+
+  <!-- 3 Parameter Metric Tiles -->
+  <g transform="translate(64, 124)">
+    <!-- Tile 1: PM2.5 -->
+    <rect x="0" y="0" width="136" height="104" rx="16" fill="#F4FAF7" stroke="#128F5E" stroke-opacity="0.12"/>
+    <text x="16" y="26" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#042619" opacity="0.6">Udara Ambien PM2.5</text>
+    <text x="16" y="56" font-family="'Onest', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#042619">16 <tspan font-size="12" font-weight="500" fill="#128F5E">µg/m³</tspan></text>
+    <polyline points="16,84 36,78 56,82 76,72 96,75 118,68" stroke="#188F38" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Tile 2: pH Air -->
+    <rect x="148" y="0" width="136" height="104" rx="16" fill="#F4FAF7" stroke="#128F5E" stroke-opacity="0.12"/>
+    <text x="164" y="26" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#042619" opacity="0.6">pH Air Limbah</text>
+    <text x="164" y="56" font-family="'Onest', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#042619">7.2 <tspan font-size="12" font-weight="500" fill="#128F5E">Netral</tspan></text>
+    <polyline points="164,78 184,76 204,79 224,75 244,77 266,76" stroke="#128F5E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Tile 3: BOD/COD -->
+    <rect x="296" y="0" width="136" height="104" rx="16" fill="#F4FAF7" stroke="#128F5E" stroke-opacity="0.12"/>
+    <text x="312" y="26" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#042619" opacity="0.6">Indeks BOD / COD</text>
+    <text x="312" y="56" font-family="'Onest', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#128F5E">Normal</text>
+    <rect x="312" y="72" width="104" height="8" rx="4" fill="#DCEFE4"/>
+    <rect x="312" y="72" width="44" height="8" rx="4" fill="#188F38"/>
+    <text x="312" y="93" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#042619" opacity="0.55">42% dari ambang batas</text>
+  </g>
+
+  <!-- Sampling Table Preview -->
+  <g transform="translate(64, 244)">
+    <rect x="0" y="0" width="432" height="58" rx="14" fill="#F8FBFA"/>
+    <text x="16" y="24" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#042619">Titik Sampling: Outfall IPAL &amp; Upwind</text>
+    <text x="16" y="43" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" fill="#042619" opacity="0.55">Laporan otomatis tersinkron ke SIMPEL KLHK</text>
+    <rect x="330" y="16" width="86" height="26" rx="8" fill="#042619"/>
+    <text x="373" y="33" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Lihat LHU</text>
+  </g>
+
+  <!-- Floating KAN Accreditation Seal -->
+  <g filter="url(#f3-shadow-sm)" transform="translate(322, 18)">
+    <rect x="0" y="0" width="192" height="40" rx="20" fill="#042619"/>
+    <circle cx="22" cy="20" r="11" fill="#188F38"/>
+    <path d="M17.5 20L20.5 23L26.5 17" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="41" y="24.5" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Lab Terakreditasi KAN</text>
+  </g>
+</svg>
